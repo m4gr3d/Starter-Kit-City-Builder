@@ -4,8 +4,14 @@
 [ext_resource type="Script" uid="uid://cvyc1t5ixfdbm" path="res://scripts/xr_main.gd" id="1_qwytd"]
 [ext_resource type="PackedScene" uid="uid://clc5dre31iskm" path="res://addons/godot-xr-tools/xr/start_xr.tscn" id="2_qwytd"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_og1vs"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.21960784)
+albedo_texture_msdf = true
+
 [sub_resource type="BoxMesh" id="BoxMesh_3carf"]
-size = Vector3(0.5, 0.5, 0.5)
+material = SubResource("StandardMaterial3D_og1vs")
+size = Vector3(10, 7.5, 10)
 
 [node name="XrMain" type="Node3D" unique_id=307324866]
 script = ExtResource("1_qwytd")
@@ -13,7 +19,8 @@ script = ExtResource("1_qwytd")
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=50147746]
 
 [node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1361888300]
-transform = Transform3D(1, 0, 0, 0, 0.885923, 0.46383226, 0, -0.46383226, 0.885923, 0, 10.871127, 30)
+transform = Transform3D(1, 0, 0, 0, 0.556734, 0.8306908, 0, -0.8306908, 0.556734, 0, 7.36734, 5.037527)
+current = true
 
 [node name="DebugVolume" type="MeshInstance3D" parent="XROrigin3D" unique_id=396768513]
 mesh = SubResource("BoxMesh_3carf")

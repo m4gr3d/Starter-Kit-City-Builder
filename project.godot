@@ -16,11 +16,12 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Starter Kit City Builder"
 config/tags=PackedStringArray("starterkit")
-run/main_scene="uid://clt5khpg6lmde"
+run/main_scene="uid://vgwrcfy1qawf"
 config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0.92549, 0.92549, 0.960784, 1)
 config/icon="res://icon.png"
 boot_splash/image="res://splash-screen.png"
+run/main_scene.xr_editor="uid://clt5khpg6lmde"
 
 [autoload]
 
